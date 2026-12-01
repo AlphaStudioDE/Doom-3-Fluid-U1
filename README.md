@@ -1,0 +1,28 @@
+# Doom 3 for Fluid U1
+
+I wanted to see if the Snapmaker U1 could run the classic Doom 3 on its own little screen. After testing the engine, USB controller and several display paths on the printer, I put together a USB package you can add to Fluid Games just like any other portable game.
+
+The download contains the ARM64 engine and the libraries it needs for this port. **You supply the nine data files from your own copy of the original Doom 3.** I used the classic GOG installation to verify the layout.
+
+[Download Doom 3 for Fluid U1](https://github.com/AlphaStudioDE/Doom-3-Fluid-U1/releases/tag/v0.1.0-lab)
+
+## What goes on the flash drive
+
+1. Extract `Doom-3-Fluid-U1-v0.1.0-lab.zip` and copy the resulting **`Doom 3`** folder to the flash drive.
+2. On your computer, open the **`base`** folder inside the installed **classic Doom 3 (2004)**. Copy **`pak000.pk4` through `pak008.pk4`** into **`Doom 3/base/` on the flash drive**. Keep the nine archives intact.
+3. Eject the drive, connect it and a USB controller to the U1, and open **Fluid Labs → Games → Add game → Doom 3 → Use this folder → Play from USB**.
+4. Open **Doom 3** from Games. To return to Fluid with the controller, open the pause menu with **Start** and hold **L1 + R1** together for about two seconds.
+
+**Requires a Fluid build with portable USB game support and its Mali runtime.** Launch while the U1 is idle with **Root Access** enabled. This is a LAB preview.
+
+The [USB setup guide](USB-SETUP.md) shows the exact folder tree, how to find the files in GOG or Steam, and how to check for missing files.
+
+## On the U1
+
+<img src="screenshots/doom3-u1.png" width="480" height="320" alt="Doom 3 gameplay captured on the Snapmaker U1 display">
+
+The screenshot is from a hardware test using the original game data. If you try the port, I’d like to hear what controller you used and how it ran on your U1.
+
+— Damian Borkowski
+
+Thanks to Paweł Jarczak and the Fluid U1 project, and to the authors of [d3es-multithread](https://github.com/emileb/d3es-multithread), [dhewm3](https://dhewm3.org/) and the original Doom 3 engine. The release includes the relevant notices and a separate corresponding-source archive. Game data comes from your installation.
