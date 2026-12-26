@@ -6,6 +6,8 @@ The download contains the ARM64 engine and the libraries it needs for this port.
 
 [Download Doom 3 for Fluid U1](https://github.com/AlphaStudioDE/Doom-3-Fluid-U1/releases/tag/v0.1.0-lab)
 
+**[USB package · v0.1.0-lab](https://github.com/AlphaStudioDE/Doom-3-Fluid-U1/releases/download/v0.1.0-lab/Doom-3-Fluid-U1-v0.1.0-lab.zip)** · [Verify the download and check compatibility](LAUNCH-CHECK.md)
+
 ## Using the portable Fluid Games launcher
 
 On a compatible development build, open **Fluid Labs → Games → Add game**, select **Doom 3**, then choose **Use this folder**. Play from USB with the drive connected or choose **Copy to printer** with at least 1 GiB free beyond the package size. Copying will stop if a local installation already exists.
