@@ -6,6 +6,14 @@ The download contains the ARM64 engine and the libraries it needs for this port.
 
 [Download Doom 3 for Fluid U1](https://github.com/AlphaStudioDE/Doom-3-Fluid-U1/releases/tag/v0.1.0-lab)
 
+## Using the portable Fluid Games launcher
+
+On a compatible development build, open **Fluid Labs → Games → Add game**, select **Doom 3**, then choose **Use this folder**. Play from USB with the drive connected or choose **Copy to printer** with at least 1 GiB free beyond the package size. Copying will stop if a local installation already exists.
+
+Keep all nine original pak archives in base/. Select the parent folder to use this package instead of the legacy data-only launcher. Keep the original `fluid-game.json` and runtime files together. If the folder is missing from Games, check that your Fluid build includes the matching **v0.1.0-lab** profile. Editing the manifest or mixing files from different releases can prevent launch.
+
+**Tested on a Snapmaker U1** — The classic GOG data reached the LCD. Startup showed a long frame gap and a warning about non-ASCII input. We launched the adapter directly from internal test storage with sound muted and verified Fluid returned after a timed stop. USB selection from the touchscreen and normal controller exit remain to be checked on the integrated build.
+
 ## What goes on the flash drive
 
 1. Extract `Doom-3-Fluid-U1-v0.1.0-lab.zip` and copy the resulting **`Doom 3`** folder to the flash drive.

@@ -1,5 +1,7 @@
 # Doom 3 on a flash drive
 
+See [portable launcher compatibility and test coverage](README.md#using-the-portable-fluid-games-launcher) before copying files. Keep all nine original pak archives in base/. Select the parent folder to use this package instead of the legacy data-only launcher.
+
 ## 1. Find the original game’s data
 
 Open the folder that contains the **installed classic Doom 3 (2004)**. For example, a GOG installation might sit at `D:\GOG Games\DOOM 3`. In GOG Galaxy, use the game's installation-folder option. On Steam, use **Properties → Installed Files → Browse** for the classic game.
